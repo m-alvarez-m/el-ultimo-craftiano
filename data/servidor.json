@@ -1,0 +1,47 @@
+{
+    "actualizado":  "2026-12-19T02:15:42Z",
+    "estadisticas":  {
+                         "tps":  20,
+                         "estado":  "En línea",
+                         "jugadoresOnline":  1,
+                         "maxJugadores":  3
+                     },
+    "jugadores":  [
+                      {
+                          "id":  "vancorbus",
+                          "enLinea":  true,
+                          "ultimaConexion":  "En línea ahora",
+                          "stats":  {
+                                        "bloquesMinados":  0,
+                                        "bloquesColocados":  0,
+                                        "diamantes":  0,
+                                        "muertes":  0,
+                                        "horasJugadas":  0
+                                    }
+                      }
+                  ],
+    "rankings":  {
+                     "General":  [
+                                     {
+                                         "playerId":  "vancorbus",
+                                         "valor":  1,
+                                         "etiqueta":  "1 eventos"
+                                     }
+                                 ]
+                 },
+    "records":  [
+                    {
+                        "clave":  "longest_play_streak",
+                        "nombre":  "Racha de juego más larga",
+                        "jugador":  {
+                                        "id":  "vancorbus",
+                                        "apodo":  "vancorbus"
+                                    },
+                        "valor":  7,
+                        "unidad":  "days",
+                        "valor_texto":  "7 días",
+                        "fecha":  "2026-07-16",
+                        "hasta":  "2026-07-22"
+                    }
+                ]
+}
